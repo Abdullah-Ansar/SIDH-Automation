@@ -170,7 +170,7 @@ dist/SIDH-Automation.exe
 
 <img width="1917" height="1021" alt="image" src="https://github.com/user-attachments/assets/b516a4e3-386f-457c-9938-f03ba1afc371" />
 
-![Uploading image.png…]()
+
 
 
 
