@@ -161,6 +161,19 @@ dist/SIDH-Automation.exe
 - Keep assessment data on authorized systems.
 - Follow the applicable SIDH portal policies and organizational authorization requirements.
 
+## Application Screenshot
+
+<img width="1917" height="1020" alt="image" src="https://github.com/user-attachments/assets/2e6cf345-7c7d-4bd0-8233-fb4ae9702ad2" />
+
+
+<img width="1916" height="1016" alt="image" src="https://github.com/user-attachments/assets/07b6ecd8-f09b-4222-a3af-5c06e8bc8a2e" />
+
+<img width="1917" height="1021" alt="image" src="https://github.com/user-attachments/assets/b516a4e3-386f-457c-9938-f03ba1afc371" />
+
+![Uploading image.png…]()
+
+
+
 ## Future Improvements
 
 - Improved Excel validation and reporting.
